@@ -173,6 +173,100 @@ def simulate(cs, target, i0, i1):
     return dict(sol_end=sol + cash / pl, usd=(sol * pl + cash) / p0 - 1, mdd=mdd, trades=trades)
 
 
+# ---------- swing / "quick $2-5 wins" test ----------
+NOTIONAL = 2800.0  # about 40 SOL at $70
+
+
+def swing_signals(cs):
+    c = [x["c"] for x in cs]
+    r = rsi(c)
+    e1, e2 = [False] * len(cs), [False] * len(cs)
+    for i in range(24, len(cs)):
+        if r[i] is not None and r[i] < 30:
+            e1[i] = True
+        if c[i] <= max(x["h"] for x in cs[i - 24:i]) * 0.96:
+            e2[i] = True
+    return [("RSI<30", e1), ("DIP4%", e2)]
+
+
+def swing_run(cs, sig, tp, stop, maxh=720):
+    """Buy at next open after a signal; sell at +tp (limit) or -stop; time exit after maxh hours.
+    If stop and target are both touched in one candle, assume the stop hit first (pessimistic)."""
+    n, trades, i = len(cs), [], 0
+    while i < n - 2:
+        if not sig[i]:
+            i += 1
+            continue
+        k = i + 1
+        ep = cs[k]["o"] * (1 + SLIP)
+        tpx = ep * (1 + tp)
+        sx = ep * (1 - stop) if stop else None
+        j, ex = k, None
+        while j < n:
+            b = cs[j]
+            if sx is not None and b["l"] <= sx:
+                ex = sx * (1 - SLIP)
+                break
+            if b["h"] >= tpx:
+                ex = tpx
+                break
+            if j - k >= maxh:
+                ex = b["c"] * (1 - SLIP)
+                break
+            j += 1
+        if ex is None:
+            j = n - 1
+            ex = cs[j]["c"] * (1 - SLIP)
+        trades.append((cs[k]["t"], (ex * (1 - FEE)) / (ep * (1 + FEE)) - 1, j - k + 1))
+        i = j + 1
+    return trades
+
+
+def swing_test(cs, out, results):
+    out.append("\n##### SWING TEST: buy a dip, sell for a quick +3% or +5% (about $2 or $3.50 on $70 SOL)")
+    out.append(f"Each trade uses ${NOTIONAL:,.0f} (about 40 SOL at $70), one trade at a time, hourly candles.")
+    rt = NOTIONAL * (2 * FEE + SLIP)
+    out.append(f"Fees+slippage cost about ${rt:.0f} per round trip. 'no stop' trades exit after 30 days if the target never hits.")
+    months = max(1, (cs[-1]["t"] - cs[0]["t"]) / (1000 * 86400 * 30.4))
+    for ename, sig in swing_signals(cs):
+        for tp in (0.03, 0.05):
+            for stop in (None, 0.04):
+                tr = swing_run(cs, sig, tp, stop)
+                if not tr:
+                    continue
+                pn = [p * NOTIONAL for _, p, _ in tr]
+                w = [x for x in pn if x > 0]
+                l = [x for x in pn if x <= 0]
+                cum = peak = dd = 0.0
+                for x in pn:
+                    cum += x
+                    peak = max(peak, cum)
+                    dd = max(dd, peak - cum)
+                aw = sum(w) / len(w) if w else 0.0
+                al = sum(l) / len(l) if l else 0.0
+                be = (-al / (aw - al) * 100) if (aw - al) else 0.0
+                label = f"{ename} +{tp * 100:.0f}% / " + ("no stop" if stop is None else f"-{stop * 100:.0f}% stop")
+                out.append(f"\n{label}")
+                out.append(f"  trades {len(tr)} ({len(tr) / months:.1f}/mo) | win {len(w) / len(tr):.0%} "
+                           f"(need {be:.0f}% to break even)")
+                out.append(f"  avg win ${aw:+.0f} | avg loss ${al:+.0f} | worst ${min(pn):+.0f} | "
+                           f"avg hold {sum(h for _, _, h in tr) / len(tr) / 24:.1f} days")
+                out.append(f"  per trade ${sum(pn) / len(pn):+.1f} | TOTAL ${sum(pn):+,.0f} | max drawdown ${dd:,.0f}")
+                yr = {}
+                for t, p, _ in tr:
+                    y = datetime.fromtimestamp(t / 1000, timezone.utc).year
+                    yr.setdefault(y, [0, 0.0])
+                    yr[y][0] += 1
+                    yr[y][1] += p * NOTIONAL
+                out.append("  by year: " + "  ".join(f"{y}:{v[1] / 1000:+.1f}k" for y, v in sorted(yr.items())))
+                big = [v for v in yr.values() if v[0] >= 15]
+                results[label] = bool(big) and all(v[1] > 0 for v in big) and sum(pn) > 0
+    out.append("\n##### SWING VERDICT RULE (set in advance)")
+    out.append("Interesting only if TOTAL > 0 AND every calendar year with 15+ trades is positive.")
+    for k, ok in results.items():
+        out.append(f"  {k:<28}{'PASSES' if ok else 'fails'}")
+
+
 def day(ms):
     return datetime.fromtimestamp(ms / 1000, timezone.utc).strftime("%Y-%m-%d")
 
@@ -221,6 +315,9 @@ def main():
         section("HOURLY candles (short-term 'quick money' rules)", hourly, strategies, out, results)
     else:
         out.append("\nHOURLY DATA UNAVAILABLE (needs Binance history)")
+    swing_results = {}
+    if hourly:
+        swing_test(hourly, out, swing_results)
     # verdict
     out.append("\n##### VERDICT RULE (set in advance)")
     out.append("A strategy is only worth a forward paper test if SOL_end > 1.00x in BOTH")
