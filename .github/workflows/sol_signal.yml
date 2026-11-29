@@ -1,0 +1,39 @@
+name: sol-signal
+on:
+  schedule:
+    - cron: "10 0 * * *"
+    - cron: "10 6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "sol_signal.py"
+      - ".github/workflows/sol_signal.yml"
+permissions:
+  contents: write
+concurrency:
+  group: sol-signal
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Backtest the logic on history
+        run: python3 sol_signal.py backtest | tee SIGNAL_BACKTEST.txt
+      - name: Today's signal
+        run: python3 sol_signal.py
+      - name: Save results
+        run: |
+          git config user.name "sol-signal"
+          git config user.email "bot@users.noreply.github.com"
+          git add SIGNAL.txt SIGNAL_BACKTEST.txt state_signal.json signals_log.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "signal update" -q
+            git pull --rebase --autostash -q || true
+            git push -q || true
+          fi
