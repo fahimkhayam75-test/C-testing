@@ -1,0 +1,69 @@
+SOL STRATEGY LAB  |  run 2026-11-29 20:29 UTC
+Costs: 0.10% fee + 0.05% slippage per trade. SOL_end: start with 1.00 SOL; above 1.00x beats just holding.
+Daily data: Binance data-api.binance.vision
+
+##### DAILY candles (swing/trend rules): 2301 candles, 2020-08-11 to 2026-11-28
+
+[BEFORE 2025] 2020-08-11 -> 2024-12-31  SOL $2.85 -> $189.31
+strategy           SOL_end      USD  maxDD  trades
+HOLD                 1.00x   +6542%    96%       0
+SMA50_TREND          2.22x  +14637%    69%      85
+SMA100_TREND         0.29x   +1820%    85%      82
+EMA20_50_CROSS       1.12x   +7353%    77%      27
+BREAKOUT_20_10       1.51x   +9909%    73%      43
+RSI_DIP_DAILY        0.02x     +41%    64%      15
+
+[2025 ON (untouched)] 2025-01-01 -> 2026-11-28  SOL $189.31 -> $70.53
+strategy           SOL_end      USD  maxDD  trades
+HOLD                 1.00x     -63%    76%       0
+SMA50_TREND          2.29x     -15%    60%      43
+SMA100_TREND         2.43x      -9%    45%      31
+EMA20_50_CROSS       2.05x     -24%    42%      17
+BREAKOUT_20_10       2.32x     -14%    34%      21
+RSI_DIP_DAILY        1.83x     -32%    51%      10
+
+[ALL] 2020-08-11 -> 2026-11-28  SOL $2.85 -> $70.53
+strategy           SOL_end      USD  maxDD  trades
+HOLD                 1.00x   +2375%    96%       0
+SMA50_TREND          5.08x  +12476%    69%     127
+SMA100_TREND         0.70x   +1642%    85%     113
+EMA20_50_CROSS       2.30x   +5602%    77%      43
+BREAKOUT_20_10       3.50x   +8564%    73%      63
+RSI_DIP_DAILY        0.04x      -4%    64%      24
+
+Hourly data: Binance data-api.binance.vision
+
+##### HOURLY candles (short-term 'quick money' rules): 55218 candles, 2020-08-11 to 2026-11-29
+
+[BEFORE 2025] 2020-08-11 -> 2024-12-31  SOL $2.85 -> $189.31
+strategy           SOL_end      USD  maxDD  trades
+HOLD                 1.00x   +6542%    97%       0
+RSI_DIP_1H           0.02x     +46%    67%     523
+SMA200_1H_TREND      0.16x    +962%    80%    1255
+EMA12_48_1H          0.72x   +4691%    71%     900
+
+[2025 ON (untouched)] 2025-01-01 -> 2026-11-29  SOL $189.31 -> $72.27
+strategy           SOL_end      USD  maxDD  trades
+HOLD                 1.00x     -62%    79%       0
+RSI_DIP_1H           1.14x     -56%    64%     249
+SMA200_1H_TREND      0.82x     -69%    80%     606
+EMA12_48_1H          0.89x     -66%    79%     422
+
+[ALL] 2020-08-11 -> 2026-11-29  SOL $2.85 -> $72.27
+strategy           SOL_end      USD  maxDD  trades
+HOLD                 1.00x   +2436%    97%       0
+RSI_DIP_1H           0.03x     -36%    84%     771
+SMA200_1H_TREND      0.13x    +232%    83%    1860
+EMA12_48_1H          0.64x   +1532%    79%    1322
+
+##### VERDICT RULE (set in advance)
+A strategy is only worth a forward paper test if SOL_end > 1.00x in BOTH
+'BEFORE 2025' and '2025 ON', after costs. Passing is not proof; failing is a no.
+  SMA50_TREND       PASSES both windows  (2.22x / 2.29x)
+  SMA100_TREND      fails  (0.29x / 2.43x)
+  EMA20_50_CROSS    PASSES both windows  (1.12x / 2.05x)
+  BREAKOUT_20_10    PASSES both windows  (1.51x / 2.32x)
+  RSI_DIP_DAILY     fails  (0.02x / 1.83x)
+  RSI_DIP_1H        fails  (0.02x / 1.14x)
+  SMA200_1H_TREND   fails  (0.16x / 0.82x)
+  EMA12_48_1H       fails  (0.72x / 0.89x)
