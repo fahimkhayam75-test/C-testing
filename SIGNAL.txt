@@ -1,0 +1,13 @@
+SOL SIGNAL | daily candle closed 2026-11-28 UTC | price $70.53
+ACTION: SELL
+Regime: DOWNTREND
+Why: Downtrend: price $70.53 is under the 50-day average $89.86 and that average is falling.
+50-day avg $89.86 (-4.7% over 5 days) | 20-day high $90.01 | volume 0.4x normal
+
+Paper portfolio (started 2026-11-28 with 40 SOL at $70.53):
+  now holding USDT $2,817 | worth $2,817 = 39.9 SOL-equivalent
+  just holding 40 SOL would be $2,821
+
+Not financial advice. Signals use the daily close and can lag fast moves.
+
+Recent days: 11-28 SELL
