@@ -1,4 +1,4 @@
-SOL STRATEGY LAB  |  run 2026-11-29 20:29 UTC
+SOL STRATEGY LAB  |  run 2026-11-29 20:40 UTC
 Costs: 0.10% fee + 0.05% slippage per trade. SOL_end: start with 1.00 SOL; above 1.00x beats just holding.
 Daily data: Binance data-api.binance.vision
 
@@ -55,6 +55,69 @@ HOLD                 1.00x   +2436%    97%       0
 RSI_DIP_1H           0.03x     -36%    84%     771
 SMA200_1H_TREND      0.13x    +232%    83%    1860
 EMA12_48_1H          0.64x   +1532%    79%    1322
+
+##### SWING TEST: buy a dip, sell for a quick +3% or +5% (about $2 or $3.50 on $70 SOL)
+Each trade uses $2,800 (about 40 SOL at $70), one trade at a time, hourly candles.
+Fees+slippage cost about $7 per round trip. 'no stop' trades exit after 30 days if the target never hits.
+
+RSI<30 +3% / no stop
+  trades 217 (2.9/mo) | win 90% (need 90% to break even)
+  avg win $+78 | avg loss $-724 | worst $-1635 | avg hold 5.3 days
+  per trade $+0.7 | TOTAL $+141 | max drawdown $4,061
+  by year: 2020:-0.4k  2021:+3.5k  2022:-3.4k  2023:+2.2k  2024:+1.1k  2025:-1.0k  2026:-2.0k
+
+RSI<30 +3% / -4% stop
+  trades 659 (8.7/mo) | win 52% (need 60% to break even)
+  avg win $+78 | avg loss $-119 | worst $-119 | avg hold 0.6 days
+  per trade $-16.8 | TOTAL $-11,071 | max drawdown $11,187
+  by year: 2020:-0.9k  2021:-1.3k  2022:-3.4k  2023:-0.5k  2024:-0.8k  2025:-2.8k  2026:-1.4k
+
+RSI<30 +5% / no stop
+  trades 163 (2.2/mo) | win 83% (need 83% to break even)
+  avg win $+134 | avg loss $-666 | worst $-1635 | avg hold 8.1 days
+  per trade $-3.2 | TOTAL $-527 | max drawdown $4,840
+  by year: 2020:+0.2k  2021:+3.6k  2022:-3.8k  2023:+1.1k  2024:+0.3k  2025:-0.5k  2026:-1.5k
+
+RSI<30 +5% / -4% stop
+  trades 597 (7.9/mo) | win 39% (need 47% to break even)
+  avg win $+134 | avg loss $-119 | worst $-119 | avg hold 0.9 days
+  per trade $-20.5 | TOTAL $-12,213 | max drawdown $12,546
+  by year: 2020:-0.5k  2021:-1.1k  2022:-3.8k  2023:-1.1k  2024:-1.5k  2025:-2.2k  2026:-2.0k
+
+DIP4% +3% / no stop
+  trades 468 (6.2/mo) | win 92% (need 91% to break even)
+  avg win $+78 | avg loss $-775 | worst $-1749 | avg hold 4.2 days
+  per trade $+10.8 | TOTAL $+5,046 | max drawdown $6,000
+  by year: 2020:-0.8k  2021:+8.6k  2022:-3.8k  2023:+2.0k  2024:+1.7k  2025:-0.7k  2026:-2.0k
+
+DIP4% +3% / -4% stop
+  trades 3164 (41.8/mo) | win 55% (need 60% to break even)
+  avg win $+78 | avg loss $-119 | worst $-119 | avg hold 0.4 days
+  per trade $-10.0 | TOTAL $-31,763 | max drawdown $32,078
+  by year: 2020:-5.8k  2021:-4.8k  2022:-9.4k  2023:-1.4k  2024:-3.6k  2025:-3.9k  2026:-2.8k
+
+DIP4% +5% / no stop
+  trades 325 (4.3/mo) | win 88% (need 85% to break even)
+  avg win $+134 | avg loss $-751 | worst $-1749 | avg hold 6.3 days
+  per trade $+30.4 | TOTAL $+9,891 | max drawdown $5,346
+  by year: 2020:+0.1k  2021:+9.8k  2022:-3.1k  2023:+2.6k  2024:+2.8k  2025:-0.3k  2026:-2.0k
+
+DIP4% +5% / -4% stop
+  trades 2434 (32.1/mo) | win 43% (need 47% to break even)
+  avg win $+134 | avg loss $-119 | worst $-119 | avg hold 0.6 days
+  per trade $-10.1 | TOTAL $-24,565 | max drawdown $25,135
+  by year: 2020:-3.8k  2021:-1.7k  2022:-8.5k  2023:-0.8k  2024:-3.4k  2025:-2.7k  2026:-3.8k
+
+##### SWING VERDICT RULE (set in advance)
+Interesting only if TOTAL > 0 AND every calendar year with 15+ trades is positive.
+  RSI<30 +3% / no stop        fails
+  RSI<30 +3% / -4% stop       fails
+  RSI<30 +5% / no stop        fails
+  RSI<30 +5% / -4% stop       fails
+  DIP4% +3% / no stop         fails
+  DIP4% +3% / -4% stop        fails
+  DIP4% +5% / no stop         fails
+  DIP4% +5% / -4% stop        fails
 
 ##### VERDICT RULE (set in advance)
 A strategy is only worth a forward paper test if SOL_end > 1.00x in BOTH
