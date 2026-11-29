@@ -1,0 +1,32 @@
+name: sol-lab
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "sol_lab.py"
+      - ".github/workflows/sol_lab.yml"
+permissions:
+  contents: write
+concurrency:
+  group: sol-lab
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run backtest
+        run: python3 sol_lab.py | tee SOL_REPORT.txt
+      - name: Save report
+        run: |
+          git config user.name "sol-lab"
+          git config user.email "bot@users.noreply.github.com"
+          git add SOL_REPORT.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "SOL report" -q
+            git pull --rebase --autostash -q || true
+            git push -q || true
+          fi
