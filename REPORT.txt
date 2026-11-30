@@ -5,11 +5,11 @@ profit factor 0.47 | expectancy/trade $-0.43 | max drawdown $12.18
 verdict: too early, need 5 more closed trades
 cash $89.33
 === BALANCED ===
-closed 54 | wins 17 (31%) | open 0 (profit already banked on open: $+0.00)
+closed 54 | wins 17 (31%) | open 1 (profit already banked on open: $+0.00)
 total P&L $-25.61 | avg win $+1.24 | avg loss $-1.26
 profit factor 0.45 | expectancy/trade $-0.47 | max drawdown $25.86
 verdict: NOT working, do not trade real money with this
-cash $74.39
+cash $70.64
 === CALM ===
 closed 21 | wins 6 (29%) | open 0 (profit already banked on open: $+0.00)
 total P&L $-14.23 | avg win $+1.05 | avg loss $-1.37
