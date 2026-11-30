@@ -1,1 +1,1 @@
-{"holding": false, "units": 0.0, "cash": 2816.9682, "start_price": 70.53, "start_date": "2026-11-28", "last_t": 1795824000000, "last_regime": "DOWNTREND", "last_action": "SELL", "last_why": "Downtrend: price $70.53 is under the 50-day average $89.86 and that average is falling."}
+{"holding": false, "units": 0.0, "cash": 2816.9682, "start_price": 70.53, "start_date": "2026-11-28", "last_t": 1795910400000, "last_regime": "RELIEF_BOUNCE", "last_action": "WAIT", "last_why": "Bounce inside a downtrend. Do NOT buy this."}

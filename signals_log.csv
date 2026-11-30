@@ -1,2 +1,3 @@
 candle_date,price,regime,action,holding_after
 2026-11-28,70.53,DOWNTREND,SELL,False
+2026-11-29,71.39,RELIEF_BOUNCE,WAIT,False
