@@ -1,18 +1,18 @@
 === SAFE ===
-closed 25 | wins 8 (32%) | open 0 (profit already banked on open: $+0.00)
+closed 25 | wins 8 (32%) | open 1 (profit already banked on open: $+0.00)
 total P&L $-10.67 | avg win $+1.17 | avg loss $-1.18
 profit factor 0.47 | expectancy/trade $-0.43 | max drawdown $12.18
 verdict: too early, need 5 more closed trades
-cash $89.33
+cash $84.84
 === BALANCED ===
-closed 55 | wins 17 (31%) | open 0 (profit already banked on open: $+0.00)
+closed 55 | wins 17 (31%) | open 1 (profit already banked on open: $+0.00)
 total P&L $-26.62 | avg win $+1.24 | avg loss $-1.25
 profit factor 0.44 | expectancy/trade $-0.48 | max drawdown $26.62
 verdict: NOT working, do not trade real money with this
-cash $73.38
+cash $69.68
 === CALM ===
-closed 23 | wins 7 (30%) | open 0 (profit already banked on open: $+0.00)
+closed 23 | wins 7 (30%) | open 1 (profit already banked on open: $+0.00)
 total P&L $-12.20 | avg win $+1.35 | avg loss $-1.35
 profit factor 0.44 | expectancy/trade $-0.53 | max drawdown $15.89
 verdict: too early, need 7 more closed trades
-cash $87.80
+cash $83.38
