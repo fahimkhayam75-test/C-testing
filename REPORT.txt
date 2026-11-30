@@ -11,8 +11,8 @@ profit factor 0.44 | expectancy/trade $-0.48 | max drawdown $26.62
 verdict: NOT working, do not trade real money with this
 cash $73.38
 === CALM ===
-closed 22 | wins 7 (32%) | open 0 (profit already banked on open: $+0.00)
+closed 22 | wins 7 (32%) | open 1 (profit already banked on open: $+0.00)
 total P&L $-11.07 | avg win $+1.35 | avg loss $-1.37
 profit factor 0.46 | expectancy/trade $-0.50 | max drawdown $15.89
 verdict: too early, need 8 more closed trades
-cash $88.93
+cash $84.46
