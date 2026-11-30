@@ -294,3 +294,4 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-11-30T15:41:29.942825+00:00,CALM,SELL,INFINITE,daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or,0.0002647,2.6,0.4,trailing stop,
 2026-11-30T22:40:20.869071+00:00,SAFE,BUY,INFINITE,daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or,0.00050161,4.46,,passed filters,liq=60335;vol_h1=82589;age_min=516;buys=998;sells=897;h1=40.67;m5=9.48
 2026-11-30T23:03:39.345658+00:00,BALANCED,BUY,CS,skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump,0.00019508200000000001,3.61,,passed filters,liq=30296;vol_h1=232888;age_min=81;buys=396;sells=301;h1=51.51;m5=0.76
+2026-11-30T23:07:43.666027+00:00,BALANCED,SELL,CS,skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump,0.0002914,2.58,0.76,take profit 1,
