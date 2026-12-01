@@ -1,13 +1,13 @@
-SOL SIGNAL | daily candle closed 2026-11-29 UTC | price $71.39
+SOL SIGNAL | daily candle closed 2026-11-30 UTC | price $72.57
 ACTION: WAIT
 Regime: RELIEF_BOUNCE
 Why: Bounce inside a downtrend. Do NOT buy this.
-50-day avg $89.08 (-4.5% over 5 days) | 20-day high $88.46 | volume 0.7x normal
+50-day avg $88.31 (-4.3% over 5 days) | 20-day high $86.82 | volume 0.7x normal
 
 Paper portfolio (started 2026-11-28 with 40 SOL at $70.53):
-  now holding USDT $2,817 | worth $2,817 = 39.5 SOL-equivalent
-  just holding 40 SOL would be $2,856
+  now holding USDT $2,817 | worth $2,817 = 38.8 SOL-equivalent
+  just holding 40 SOL would be $2,903
 
 Not financial advice. Signals use the daily close and can lag fast moves.
 
-Recent days: 11-28 SELL | 11-29 WAIT
+Recent days: 11-28 SELL | 11-29 WAIT | 11-30 WAIT

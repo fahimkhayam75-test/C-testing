@@ -1,4 +1,4 @@
-SOL SIGNAL SYSTEM BACKTEST | 2302 daily candles 2020-08-11 to 2026-11-29
+SOL SIGNAL SYSTEM BACKTEST | 2303 daily candles 2020-08-11 to 2026-11-30
 SOL_end: start with 1.00 SOL, 0.10% fee + 0.05% slippage per trade. Above 1.00x beats holding.
 Signals use the daily close and trade at the next open.
 
@@ -9,30 +9,30 @@ SMA50_TREND(ref)         2.22x  +14637%    69%      85
 SIGNAL_A buy-breakout    1.81x  +11949%    62%      21
 SIGNAL_B +uptrend        0.71x   +4624%    71%      41
 
-[2025 ON] 2025-01-01 -> 2026-11-29  SOL $189.31 -> $71.39
+[2025 ON] 2025-01-01 -> 2026-11-30  SOL $189.31 -> $72.57
 strategy               SOL_end      USD  maxDD  trades
 HOLD                     1.00x     -62%    76%       0
-SMA50_TREND(ref)         2.26x     -15%    60%      43
-SIGNAL_A buy-breakout    1.65x     -38%    49%      13
-SIGNAL_B +uptrend        1.74x     -35%    53%      25
+SMA50_TREND(ref)         2.22x     -15%    60%      43
+SIGNAL_A buy-breakout    1.62x     -38%    49%      13
+SIGNAL_B +uptrend        1.71x     -35%    53%      25
 
-[ALL] 2020-08-11 -> 2026-11-29  SOL $2.85 -> $71.39
+[ALL] 2020-08-11 -> 2026-11-30  SOL $2.85 -> $72.57
 strategy               SOL_end      USD  maxDD  trades
-HOLD                     1.00x   +2405%    96%       0
-SMA50_TREND(ref)         5.02x  +12476%    69%     127
-SIGNAL_A buy-breakout    2.99x   +7392%    62%      33
-SIGNAL_B +uptrend        1.24x   +2996%    79%      65
+HOLD                     1.00x   +2446%    96%       0
+SMA50_TREND(ref)         4.94x  +12476%    69%     127
+SIGNAL_A buy-breakout    2.94x   +7392%    62%      33
+SIGNAL_B +uptrend        1.22x   +2996%    79%      65
 
 Does the label mean anything? SOL's next-10-day move after each regime:
 regime           days  avg 10d   % up
 BREAKOUT           65   +10.1%    63%
 UPTREND           841    +6.8%    52%
 NEUTRAL           442    +0.4%    43%
-DOWNTREND         458    -0.4%    50%
+DOWNTREND         459    -0.3%    50%
 RELIEF_BOUNCE     426    +3.0%    52%
 
 RULE (set in advance): a SIGNAL version is only credible if SOL_end > 1.00x in BOTH
 'BEFORE 2025' and '2025 ON'. BREAKOUT should show a clearly better next-10-day record than
 RELIEF_BOUNCE and DOWNTREND, or the 'pump' label isn't worth trusting.
-  SIGNAL_A buy-breakout PASSES (1.81x / 1.65x)
-  SIGNAL_B +uptrend     fails (0.71x / 1.74x)
+  SIGNAL_A buy-breakout PASSES (1.81x / 1.62x)
+  SIGNAL_B +uptrend     fails (0.71x / 1.71x)
