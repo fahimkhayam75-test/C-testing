@@ -296,3 +296,6 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-11-30T23:03:39.345658+00:00,BALANCED,BUY,CS,skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump,0.00019508200000000001,3.61,,passed filters,liq=30296;vol_h1=232888;age_min=81;buys=396;sells=301;h1=51.51;m5=0.76
 2026-11-30T23:07:43.666027+00:00,BALANCED,SELL,CS,skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump,0.0002914,2.58,0.76,take profit 1,
 2026-11-30T23:25:12.345585+00:00,BALANCED,BUY,ILLAMA,DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump,0.000516339,3.64,,passed filters,liq=50273;vol_h1=193532;age_min=71;buys=11135;sells=5697;h1=76.46;m5=16.35
+2026-12-01T00:00:56.284168+00:00,BALANCED,BUY,Winston,7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump,0.000549711,3.64,,passed filters,liq=54203;vol_h1=697002;age_min=68;buys=19108;sells=4328;h1=84.52;m5=118
+2026-12-01T00:04:57.928380+00:00,BALANCED,SELL,Winston,7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump,0.0007808,2.48,0.64,take profit 1,
+2026-12-01T00:06:58.790917+00:00,BALANCED,SELL,Winston,7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump,0.0005916,1.87,0.04,trailing stop,
