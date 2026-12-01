@@ -310,3 +310,4 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-01T03:59:48.974779+00:00,SAFE,BUY,FI,MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump,0.00079104,4.47,,passed filters,liq=63922;vol_h1=83133;age_min=181;buys=2390;sells=908;h1=2.83;m5=2.01
 2026-12-01T04:31:20.391537+00:00,CALM,BUY,FI,MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump,0.000906915,4.45,,passed filters,liq=68534;vol_h1=75976;age_min=213;buys=2463;sells=797;h1=11.01;m5=11.15
 2026-12-01T04:44:30.270245+00:00,BALANCED,BUY,SICLA,9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump,0.000705756,3.76,,passed filters,liq=59799;vol_h1=628824;age_min=62;buys=5414;sells=3942;h1=57.39;m5=11.45
+2026-12-01T04:54:40.697855+00:00,BALANCED,SELL,SICLA,9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump,0.0005186,2.65,-1.14,stop loss,
