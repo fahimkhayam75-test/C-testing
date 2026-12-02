@@ -356,3 +356,4 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-02T07:30:50.174769+00:00,BALANCED,BUY,RIP.BUFFETT,CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump,0.000283662,3.64,,passed filters,liq=36504;vol_h1=34287;age_min=94;buys=4734;sells=1458;h1=57.01;m5=0.49
 2026-12-02T07:32:52.068489+00:00,SAFE,BUY,CatBoy,7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump,0.00225364,4.5,,passed filters,liq=109486;vol_h1=70642;age_min=435;buys=8717;sells=7266;h1=6.55;m5=3.08
 2026-12-02T07:32:52.068685+00:00,CALM,BUY,CatBoy,7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump,0.00225364,4.3,,passed filters,liq=109486;vol_h1=70642;age_min=435;buys=8717;sells=7266;h1=6.55;m5=3.08
+2026-12-02T08:32:42.319449+00:00,CALM,BUY,RIP.BUFFETT,CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump,0.000373169,4.3,,passed filters,liq=42371;vol_h1=30129;age_min=156;buys=4517;sells=1396;h1=28.79;m5=0.84
