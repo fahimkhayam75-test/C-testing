@@ -352,3 +352,7 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-02T02:21:44.519590+00:00,CALM,SELL,Warren,F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4,0.03573,3.87,-0.48,liquidity pulled,
 2026-12-02T03:09:17.215909+00:00,BALANCED,SELL,CatBoy,7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump,0.001675,4.77,2.99,trailing stop,
 2026-12-02T07:22:45.673088+00:00,BALANCED,BUY,Appix0,7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump,0.000298597,3.71,,passed filters,liq=39453;vol_h1=516018;age_min=111;buys=2618;sells=2074;h1=89.5;m5=7.36
+2026-12-02T07:29:49.391128+00:00,BALANCED,SELL,Appix0,7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump,0.0001965,2.34,-1.4,stop loss,
+2026-12-02T07:30:50.174769+00:00,BALANCED,BUY,RIP.BUFFETT,CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump,0.000283662,3.64,,passed filters,liq=36504;vol_h1=34287;age_min=94;buys=4734;sells=1458;h1=57.01;m5=0.49
+2026-12-02T07:32:52.068489+00:00,SAFE,BUY,CatBoy,7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump,0.00225364,4.5,,passed filters,liq=109486;vol_h1=70642;age_min=435;buys=8717;sells=7266;h1=6.55;m5=3.08
+2026-12-02T07:32:52.068685+00:00,CALM,BUY,CatBoy,7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump,0.00225364,4.3,,passed filters,liq=109486;vol_h1=70642;age_min=435;buys=8717;sells=7266;h1=6.55;m5=3.08
