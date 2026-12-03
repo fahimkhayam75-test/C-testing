@@ -392,3 +392,5 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-03T06:50:18.639871+00:00,CALM,BUY,MARS,DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump,0.000734184,4.01,,passed filters,liq=61439;vol_h1=33297;age_min=183;buys=7985;sells=4433;h1=25.64;m5=0.01
 2026-12-03T07:47:40.889961+00:00,BALANCED,SELL,MARS,DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump,0.0004799,1.95,-1.2,stop loss,
 2026-12-03T07:47:40.890090+00:00,CALM,SELL,MARS,DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump,0.0004799,2.51,-1.53,stop loss,
+2026-12-03T07:49:43.248058+00:00,BALANCED,BUY,TERMINUS,6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR,0.000249569,3.06,,passed filters,liq=39408;vol_h1=23685;age_min=652;buys=329;sells=251;h1=5.9;m5=16.63
+2026-12-03T07:49:43.248269+00:00,CALM,BUY,TERMINUS,6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR,0.000249569,3.93,,passed filters,liq=39408;vol_h1=23685;age_min=652;buys=329;sells=251;h1=5.9;m5=16.63
