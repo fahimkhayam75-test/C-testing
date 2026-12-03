@@ -374,3 +374,5 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-02T19:24:17.053494+00:00,BALANCED,BUY,SI,Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump,0.000417974,3.3,,passed filters,liq=46112;vol_h1=263381;age_min=72;buys=9463;sells=5714;h1=14.88;m5=21.11
 2026-12-02T19:53:36.611501+00:00,BALANCED,SELL,SI,Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump,0.0006295,2.38,0.72,take profit 1,
 2026-12-02T20:00:41.986262+00:00,BALANCED,SELL,SI,Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump,0.000457,1.72,0.06,trailing stop,
+2026-12-03T01:21:18.409886+00:00,BALANCED,BUY,Omni,3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU,0.00021733,3.34,,passed filters,liq=37018;vol_h1=218518;age_min=116;buys=3303;sells=2379;h1=11.3;m5=9.2
+2026-12-03T01:21:18.410080+00:00,CALM,BUY,Omni,3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU,0.00021733,4.02,,passed filters,liq=37018;vol_h1=218518;age_min=116;buys=3303;sells=2379;h1=11.3;m5=9.2

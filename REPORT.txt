@@ -5,14 +5,14 @@ profit factor 0.51 | expectancy/trade $-0.33 | max drawdown $12.18
 verdict: NOT working, do not trade real money with this
 cash $88.92
 === BALANCED ===
-closed 79 | wins 26 (33%) | open 0 (profit already banked on open: $+0.00)
+closed 79 | wins 26 (33%) | open 1 (profit already banked on open: $+0.00)
 total P&L $-33.14 | avg win $+1.27 | avg loss $-1.25
 profit factor 0.50 | expectancy/trade $-0.42 | max drawdown $33.91
 verdict: NOT working, do not trade real money with this
-cash $66.86
+cash $63.49
 === CALM ===
-closed 34 | wins 10 (29%) | open 0 (profit already banked on open: $+0.00)
+closed 34 | wins 10 (29%) | open 1 (profit already banked on open: $+0.00)
 total P&L $-19.57 | avg win $+1.24 | avg loss $-1.33
 profit factor 0.39 | expectancy/trade $-0.58 | max drawdown $19.57
 verdict: NOT working, do not trade real money with this
-cash $80.43
+cash $76.37
