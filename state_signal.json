@@ -1,1 +1,1 @@
-{"holding": false, "units": 0.0, "cash": 2816.9682, "start_price": 70.53, "start_date": "2026-11-28", "last_t": 1796169600000, "last_regime": "DOWNTREND", "last_action": "WAIT", "last_why": "Downtrend: stay out."}
+{"holding": false, "units": 0.0, "cash": 2816.9682, "start_price": 70.53, "start_date": "2026-11-28", "last_t": 1796256000000, "last_regime": "RELIEF_BOUNCE", "last_action": "WAIT", "last_why": "Bounce inside a downtrend. Do NOT buy this."}
