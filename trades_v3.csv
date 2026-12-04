@@ -416,3 +416,4 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-04T00:58:34.765899+00:00,CALM,SELL,SQI,9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump,0.0001686,2.91,-0.93,stop loss,
 2026-12-04T02:21:28.626318+00:00,BALANCED,SELL,qOMPUTE,ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump,0.0001202,0.36,-2.65,stop loss,
 2026-12-04T02:26:33.406478+00:00,BALANCED,BUY,Jordglob,AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump,0.00040973400000000003,2.81,,passed filters,liq=47356;vol_h1=798982;age_min=81;buys=11390;sells=8732;h1=104;m5=12.58
+2026-12-04T02:40:40.752368+00:00,BALANCED,SELL,Jordglob,AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump,0.0003231,2.12,-0.72,stop loss,
