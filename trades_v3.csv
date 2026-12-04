@@ -432,3 +432,4 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-04T08:07:26.380373+00:00,BALANCED,BUY,OPCAT,9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh,0.000125351,2.73,,passed filters,liq=31057;vol_h1=30687;age_min=647;buys=318;sells=282;h1=53.63;m5=10.86
 2026-12-04T09:19:28.810003+00:00,SAFE,SELL,ACR,c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump,3.035,4.04,-0.27,dead money,
 2026-12-04T09:20:29.222412+00:00,BALANCED,SELL,ACR,c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump,3.014,2.55,-0.21,dead money,
+2026-12-04T09:23:32.421568+00:00,BALANCED,SELL,OPCAT,9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh,0.0001878,1.96,0.57,take profit 1,
