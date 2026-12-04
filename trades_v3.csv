@@ -427,3 +427,4 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-04T06:21:16.819869+00:00,BALANCED,SELL,Emmy,4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump,0.001499,2.06,-0.74,stop loss,
 2026-12-04T07:18:52.445403+00:00,SAFE,BUY,ACR,c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump,3.0953559999999998,4.28,,passed filters,liq=3783064;vol_h1=275713;age_min=615;buys=917;sells=57;h1=36.49;m5=-0.25
 2026-12-04T07:19:52.872177+00:00,BALANCED,BUY,ACR,c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump,3.0956650000000003,2.73,,passed filters,liq=3783241;vol_h1=275881;age_min=616;buys=926;sells=59;h1=36.5;m5=0.25
+2026-12-04T07:40:06.254118+00:00,SAFE,BUY,Emmy,4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump,0.0019673,4.28,,passed filters,liq=100266;vol_h1=322565;age_min=234;buys=11378;sells=6506;h1=18.35;m5=3.31
