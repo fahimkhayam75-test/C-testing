@@ -443,3 +443,6 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-04T14:50:49.506000+00:00,CALM,SELL,Suzy,HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump,0.0003397,2.79,-0.9,stop loss,
 2026-12-04T16:40:03.135060+00:00,BALANCED,BUY,Seg,9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump,0.000275319,2.78,,passed filters,liq=34588;vol_h1=103186;age_min=128;buys=1380;sells=518;h1=106;m5=41.45
 2026-12-04T16:48:08.585637+00:00,BALANCED,SELL,Seg,9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump,0.0002161,2.08,-0.72,stop loss,
+2026-12-04T17:45:44.992823+00:00,SAFE,BUY,Jesus,4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump,0.000865715,4.17,,passed filters,liq=69597;vol_h1=426022;age_min=733;buys=4788;sells=3853;h1=30.18;m5=0.19
+2026-12-04T17:50:47.991168+00:00,BALANCED,BUY,CHAIN,6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump,0.000215682,2.74,,passed filters,liq=39395;vol_h1=104771;age_min=110;buys=606;sells=471;h1=6.72;m5=7.79
+2026-12-04T17:50:47.991374+00:00,CALM,BUY,CHAIN,6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump,0.000215682,3.62,,passed filters,liq=39395;vol_h1=104771;age_min=110;buys=606;sells=471;h1=6.72;m5=7.79
