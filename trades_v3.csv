@@ -414,3 +414,4 @@ time,strategy,action,symbol,address,price,usd,pnl_usd,reason,entry_info
 2026-12-04T00:49:28.366508+00:00,BALANCED,BUY,qOMPUTE,ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump,0.000899087,2.98,,passed filters,liq=67779;vol_h1=373014;age_min=101;buys=9955;sells=4391;h1=50.99;m5=9.99
 2026-12-04T00:58:34.765698+00:00,BALANCED,SELL,SQI,9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump,0.0001686,2.26,-0.74,stop loss,
 2026-12-04T00:58:34.765899+00:00,CALM,SELL,SQI,9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump,0.0001686,2.91,-0.93,stop loss,
+2026-12-04T02:21:28.626318+00:00,BALANCED,SELL,qOMPUTE,ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump,0.0001202,0.36,-2.65,stop loss,
